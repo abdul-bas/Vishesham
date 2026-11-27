@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181901536232",
+    "project_id": "vishesham-94759",
+    "storage_bucket": "vishesham-94759.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181901536232:android:494f492de5e341136b525d",
+        "android_client_info": {
+          "package_name": "com.example.vishesham"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOd97iUlEYYtlfmm9470U8W32RtCt3crw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
